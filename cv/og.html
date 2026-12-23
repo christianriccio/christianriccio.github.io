@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>OG card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Newsreader:opsz,wght@6..72,560..700&family=Source+Sans+3:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+      body {
+        display: grid;
+        grid-template-columns: 430px 1fr;
+        background: #0f2942;
+        color: #f8f9fa;
+        font-family: "Source Sans 3", sans-serif;
+      }
+      .photo {
+        height: 630px;
+        width: 430px;
+        object-fit: cover;
+        object-position: center 18%;
+      }
+      .panel {
+        padding: 72px 64px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background:
+          linear-gradient(180deg, rgba(13, 148, 136, 0.18), transparent 42%),
+          #0f2942;
+      }
+      .kicker {
+        font-family: "IBM Plex Mono", monospace;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #2dd4bf;
+        font-size: 18px;
+        margin: 0 0 18px;
+      }
+      h1 {
+        font-family: Newsreader, serif;
+        font-size: 54px;
+        line-height: 1.02;
+        margin: 0 0 18px;
+        font-weight: 620;
+        max-width: none;
+        white-space: nowrap;
+      }
+      p {
+        margin: 0;
+        font-size: 26px;
+        line-height: 1.35;
+        color: #d6dee8;
+        max-width: 28ch;
+      }
+      .url {
+        margin-top: 36px;
+        font-family: "IBM Plex Mono", monospace;
+        color: #2dd4bf;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <img class="photo" src="../public/photo_square.jpg" alt="" />
+    <div class="panel">
+      <p class="kicker">Italy · PhD · Applied R&amp;D</p>
+      <h1>Christian Riccio, PhD</h1>
+      <p>Signal processing, machine learning, and privacy-aware AI for industrial systems.</p>
+      <div class="url">christianriccio.github.io</div>
+    </div>
+  </body>
+</html>
