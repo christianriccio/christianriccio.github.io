@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Christian Riccio, PhD — Applied R&amp;D, Data Science &amp; AI</title>
+    <meta
+      name="description"
+      content="Christian Riccio, PhD. Applied R&amp;D and data science: signal processing, machine learning, and privacy-aware AI for deployable industrial systems."
+    />
+    <link rel="canonical" href="https://christianriccio.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Christian Riccio, PhD — Applied R&amp;D, Data Science &amp; AI" />
+    <meta
+      property="og:description"
+      content="Applied R&amp;D and Data Science (PhD) — Turning signal processing, machine learning, and privacy-aware AI into deployable industrial systems."
+    />
+    <meta property="og:url" content="https://christianriccio.github.io/" />
+    <meta property="og:image" content="https://christianriccio.github.io/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Christian Riccio, PhD — Applied R&amp;D, Data Science &amp; AI" />
+    <meta
+      name="twitter:description"
+      content="Applied R&amp;D and Data Science (PhD) — Turning signal processing, machine learning, and privacy-aware AI into deployable industrial systems."
+    />
+    <meta name="twitter:image" content="https://christianriccio.github.io/og.jpg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Christian Riccio",
+        "honorificSuffix": "PhD",
+        "url": "https://christianriccio.github.io/",
+        "image": "https://christianriccio.github.io/photo_square.jpg",
+        "email": "mailto:riccio.christian.21@gmail.com",
+        "jobTitle": "Research Investigator",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Y Digital Srl Benefit"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Naples Federico II"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Campania Luigi Vanvitelli"
+          }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IT"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/christian-riccio-830864169",
+          "https://github.com/christianriccio",
+          "https://orcid.org/0000-0002-5867-4281",
+          "https://scholar.google.com/citations?user=VqeUxRYAAAAJ&hl=en"
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored ||
+            (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="/favicon.svg" alt="" width="28" height="28" />
+          Christian Riccio
+        </a>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#skills">Skills</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+            ◐
+          </button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div class="hero-grid">
+            <img
+              class="portrait"
+              src="/photo_square.jpg"
+              alt="Portrait of Christian Riccio"
+              width="168"
+              height="168"
+            />
+            <div>
+              <p class="kicker">Italy · Applied R&amp;D</p>
+              <h1>Christian Riccio, PhD</h1>
+              <div class="hero-meta">
+                <span class="badge">Open to Applied R&amp;D, Data Science &amp; AI roles</span>
+              </div>
+              <p class="lede">
+                Applied R&amp;D &amp; Data Science (PhD) — Turning signal processing, machine learning, and privacy-aware AI into deployable industrial systems.
+              </p>
+              <div class="cta-row">
+                <a class="btn btn-primary" href="#projects">Explore Featured Work</a>
+                <a class="btn btn-secondary" href="/Christian_Riccio_CV.pdf" download>Download CV (PDF)</a>
+                <a class="btn btn-ghost" href="#contact">Contact</a>
+              </div>
+              <div class="icon-bar" aria-label="Professional profiles">
+                <a class="icon-link" href="https://www.linkedin.com/in/christian-riccio-830864169" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.64 4.75 6.07V21h-4v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.37-2.03 2.79V21H9z"/></svg>LinkedIn ↗</a>
+                <a class="icon-link" href="https://github.com/christianriccio" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub ↗</a>
+                <a class="icon-link" href="https://orcid.org/0000-0002-5867-4281" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="7.2" r="1.2" fill="currentColor"/><path d="M10.4 10h3.2v7.2h-3.2z" fill="currentColor"/></svg>ORCID ↗</a>
+                <a class="icon-link" href="https://scholar.google.com/citations?user=VqeUxRYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 13.2L5.5 12.7 4 13.5 12 18l8-4.5-1.5-.8L12 16.2z"/></svg>Google Scholar ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="proof-bar" aria-label="Selected credentials">
+            <div class="proof-item">PhD (2026)</div>
+            <div class="proof-item">13+ Peer-Reviewed Papers</div>
+            <div class="proof-item">2 Open Datasets (Zenodo · NEMAR)</div>
+            <div class="proof-item">NCN Poland Grant Reviewer</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Featured work</p>
+              <h2>Featured Projects</h2>
+            </div>
+            <p>Four flagship case studies spanning industrial IoT, structural monitoring, mobility data, and clinical time series.</p>
+          </div>
+
+          <div class="project-list">
+            <article class="project-card">
+              <div class="project-top">
+                <div>
+                  <p class="kicker">Y Digital / YSens · IEEE SMARTCOMP 2026</p>
+                  <h3>Privacy-Preserving Agentic Reporting for IoT Asset Monitoring</h3>
+                </div>
+                <span class="tag">2026</span>
+              </div>
+              <svg class="pipeline" viewBox="0 0 860 92" role="img" aria-label="Pipeline from IoT monitoring outputs to an operator report">
+                <defs>
+                  <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                    <path d="M0 0 L8 4 L0 8 z" fill="currentColor"></path>
+                  </marker>
+                </defs>
+                <rect class="box" x="8" y="22" width="150" height="48" rx="10"></rect>
+                <rect class="box" x="198" y="22" width="150" height="48" rx="10"></rect>
+                <rect class="box" x="388" y="22" width="150" height="48" rx="10"></rect>
+                <rect class="box" x="578" y="22" width="140" height="48" rx="10"></rect>
+                <rect class="box" x="758" y="22" width="94" height="48" rx="10"></rect>
+                <text x="28" y="51">IoT outputs</text>
+                <text x="214" y="51">Chunk + retrieve</text>
+                <text x="412" y="51">On-prem LLM</text>
+                <text x="604" y="51">Aggregate</text>
+                <text x="776" y="51">Operator</text>
+                <path class="arrow" d="M158 46h32" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M348 46h32" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M538 46h32" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M718 46h32" marker-end="url(#arrowhead)"></path>
+              </svg>
+              <ol class="pipeline-steps">
+                <li>IoT outputs</li>
+                <li>Chunk + retrieve</li>
+                <li>On-prem LLM</li>
+                <li>Aggregate</li>
+                <li>Operator report</li>
+              </ol>
+              <div class="pmo">
+                <article>
+                  <span>Problem</span>
+                  <p>Operators struggle to interpret continuous IoT monitoring outputs, while sending sensitive asset data to external models creates privacy and compliance risk.</p>
+                </article>
+                <article>
+                  <span>Method</span>
+                  <p>On-premise agentic reporting with overlap-aware chunking, hierarchical aggregation, retrieval-grounded generation, and human-in-the-loop validation.</p>
+                </article>
+                <article>
+                  <span>Output</span>
+                  <p>IEEE SMARTCOMP Companion 2026 case study and a public local RAG reporting system for YSens industrial monitoring.</p>
+                </article>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/christianriccio/ysens-llm-reporting" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>
+                <a href="https://doi.org/10.1109/SMARTCOMP-COMPANION70724.2026.00085" target="_blank" rel="noopener noreferrer">DOI 10.1109/SMARTCOMP-COMPANION70724.2026.00085 ↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <div>
+                  <p class="kicker">Y Digital Srl Benefit · YSens</p>
+                  <h3>Physics-Informed Sensor Networks &amp; Industrial Anomaly Detection</h3>
+                </div>
+                <span class="tag">2026–</span>
+              </div>
+              <svg class="pipeline" viewBox="0 0 860 92" role="img" aria-label="Pipeline from vibration sensing to structural condition indicators">
+                <rect class="box" x="8" y="22" width="170" height="48" rx="10"></rect>
+                <rect class="box" x="228" y="22" width="190" height="48" rx="10"></rect>
+                <rect class="box" x="468" y="22" width="160" height="48" rx="10"></rect>
+                <rect class="box" x="678" y="22" width="174" height="48" rx="10"></rect>
+                <text x="28" y="51">Vibration series</text>
+                <text x="246" y="51">Physics-informed QC</text>
+                <text x="492" y="51">OMA / features</text>
+                <text x="698" y="51">Anomaly + KPIs</text>
+                <path class="arrow" d="M178 46h42" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M418 46h42" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M628 46h42" marker-end="url(#arrowhead)"></path>
+              </svg>
+              <ol class="pipeline-steps">
+                <li>Vibration series</li>
+                <li>Physics-informed QC</li>
+                <li>OMA / features</li>
+                <li>Anomaly + KPI layer</li>
+              </ol>
+              <div class="pmo">
+                <article>
+                  <span>Problem</span>
+                  <p>Industrial assets produce noisy vibration streams. Operational variability can trigger false alarms if monitoring ignores comparable physical conditions.</p>
+                </article>
+                <article>
+                  <span>Method</span>
+                  <p>Physics-informed data-processing pipelines, feature extraction, Operational Modal Analysis, and machine learning for comparable operating regimes. Patent filing in progress.</p>
+                </article>
+                <article>
+                  <span>Output</span>
+                  <p>SHM methods for YSens, KPI frameworks based on dynamic and quasi-static behaviour, and SDS 2026 work on data governance under sensor-data scarcity.</p>
+                </article>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <div>
+                  <p class="kicker">PhD · University of Naples Federico II</p>
+                  <h3>Mobility-as-a-Service Dynamic Survey &amp; ML Subscription Modeling</h3>
+                </div>
+                <span class="tag">2021–2026</span>
+              </div>
+              <svg class="pipeline" viewBox="0 0 860 92" role="img" aria-label="Pipeline from a dynamic travel survey to calibrated subscription models">
+                <rect class="box" x="8" y="22" width="170" height="48" rx="10"></rect>
+                <rect class="box" x="228" y="22" width="170" height="48" rx="10"></rect>
+                <rect class="box" x="448" y="22" width="180" height="48" rx="10"></rect>
+                <rect class="box" x="678" y="22" width="174" height="48" rx="10"></rect>
+                <text x="28" y="51">iOS survey app</text>
+                <text x="248" y="51">461 participants</text>
+                <text x="468" y="51">Choice + ML models</text>
+                <text x="698" y="51">Calibration / Brier</text>
+                <path class="arrow" d="M178 46h42" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M398 46h42" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M628 46h42" marker-end="url(#arrowhead)"></path>
+              </svg>
+              <ol class="pipeline-steps">
+                <li>iOS survey app</li>
+                <li>461 participants</li>
+                <li>Choice + ML models</li>
+                <li>Calibration / Brier score</li>
+              </ol>
+              <div class="pmo">
+                <article>
+                  <span>Problem</span>
+                  <p>Mobility-as-a-Service design needs stated-preference evidence on how people allocate trips and budgets across modes, not only static questionnaires.</p>
+                </article>
+                <article>
+                  <span>Method</span>
+                  <p>An iOS Swift/SwiftUI survey used by 461 participants in metropolitan Naples; random utility theory and machine learning for subscription choice, with probability calibration assessed by the Brier score.</p>
+                </article>
+                <article>
+                  <span>Output</span>
+                  <p>IEEE MT-ITS 2025 paper on the dynamic survey tool, plus doctoral modelling of MaaS subscription acceptance.</p>
+                </article>
+              </div>
+              <div class="project-links">
+                <a href="https://doi.org/10.1109/MT-ITS68460.2025.11223533" target="_blank" rel="noopener noreferrer">DOI 10.1109/MT-ITS68460.2025.11223533 ↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <div>
+                  <p class="kicker">MSc Thesis · CIRA &amp; IRCCS Neuromed</p>
+                  <h3>Epileptic Seizure Detection Portability &amp; Open EEG Datasets</h3>
+                </div>
+                <span class="tag">2021–2024</span>
+              </div>
+              <svg class="pipeline" viewBox="0 0 860 92" role="img" aria-label="Pipeline from EEG recordings to open feature datasets">
+                <rect class="box" x="8" y="22" width="160" height="48" rx="10"></rect>
+                <rect class="box" x="218" y="22" width="170" height="48" rx="10"></rect>
+                <rect class="box" x="438" y="22" width="180" height="48" rx="10"></rect>
+                <rect class="box" x="668" y="22" width="184" height="48" rx="10"></rect>
+                <text x="36" y="51">EEG series</text>
+                <text x="240" y="51">Feature tables</text>
+                <text x="462" y="51">Portability tests</text>
+                <text x="696" y="51">Zenodo · NEMAR</text>
+                <path class="arrow" d="M168 46h42" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M388 46h42" marker-end="url(#arrowhead)"></path>
+                <path class="arrow" d="M618 46h42" marker-end="url(#arrowhead)"></path>
+              </svg>
+              <ol class="pipeline-steps">
+                <li>EEG series</li>
+                <li>Feature tables</li>
+                <li>Portability tests</li>
+                <li>Zenodo · NEMAR</li>
+              </ol>
+              <div class="pmo">
+                <article>
+                  <span>Problem</span>
+                  <p>A seizure detector trained on one patient’s EEG often fails on another. High class imbalance and patient-specific dynamics make naive transfer unreliable.</p>
+                </article>
+                <article>
+                  <span>Method</span>
+                  <p>Time-, frequency-, and time-frequency features from intracranial EEG; machine learning and META-set analysis of cross-patient portability on 20 curated patient datasets.</p>
+                </article>
+                <article>
+                  <span>Output</span>
+                  <p>Open feature datasets on Zenodo and NEMAR, journal papers in Data and Neuroscience Informatics, and a public analysis repository.</p>
+                </article>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/christianriccio/Intelligent-Data-Science-Methodology-and-Portability-for-Epileptic-Seizure-Detection" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>
+                <a href="https://doi.org/10.5281/zenodo.10808054" target="_blank" rel="noopener noreferrer">Zenodo 10.5281/zenodo.10808054 ↗</a>
+                <a href="https://doi.org/10.82901/nemar.nm000388" target="_blank" rel="noopener noreferrer">NEMAR 10.82901/nemar.nm000388 ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <h3 style="margin: 28px 0 12px">Additional Projects &amp; Prototyping</h3>
+          <div class="secondary-grid">
+            <article class="card compact-card">
+              <p class="kicker">ECMS 2025 · PaB-PIF</p>
+              <h3>Blockchain vs. Cloud Multi-Criteria Decision Support</h3>
+              <p class="compact-note">AHP/TOPSIS decision support comparing blockchain and cloud architectures for privacy and performance in a smart-road setting.</p>
+              <div class="project-links" style="margin-top: 12px">
+                <a href="https://github.com/christianriccio/AHP-decision-tool" target="_blank" rel="noopener noreferrer">AHP-decision-tool ↗</a>
+                <a href="https://github.com/christianriccio/ahpadvisor" target="_blank" rel="noopener noreferrer">ahpadvisor ↗</a>
+                <a href="https://doi.org/10.7148/2025-0584" target="_blank" rel="noopener noreferrer">DOI ↗</a>
+              </div>
+            </article>
+            <article class="card compact-card">
+              <p class="kicker">Apple Developer Academy</p>
+              <h3>iOS Prototyping — Apple Developer Academy</h3>
+              <p class="compact-note">Challenge-based iOS prototyping, including Cycle for the ACEA challenge at The Big Hack Digital Edition.</p>
+              <div class="project-links" style="margin-top: 12px">
+                <a href="https://github.com/christianriccio/Cycle-" target="_blank" rel="noopener noreferrer">Cycle- ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Career</p>
+              <h2>Experience &amp; International Activities</h2>
+            </div>
+            <p>Industrial R&amp;D, doctoral research, academic appointments, and independent scientific evaluation.</p>
+          </div>
+          <div class="exp-list">
+            <article class="exp-card">
+              <header>
+                <h3>Research Investigator — Y Digital Srl Benefit</h3>
+                <span class="year">Feb 2026 – Present</span>
+              </header>
+              <p>R&amp;D on sensing, AI, and smart infrastructure: physics-informed pipelines, vibration time series, anomaly detection, IoT/edge architectures, and privacy-preserving agentic reporting for critical asset monitoring.</p>
+            </article>
+            <article class="exp-card">
+              <header>
+                <h3>International Market Entry &amp; BD Lead (France) — WILCO Paris</h3>
+                <span class="year">Oct – Nov 2026</span>
+              </header>
+              <p>International assignment for Y Digital Srl Benefit. Represented the company in the ITA Global Startup Program (WILCO Explore &amp; Develop) and at Choose Paris Region Smart Mobility TechMeeting; mapped industrial stakeholders and qualified partnership and PoC opportunities for YSens.</p>
+            </article>
+            <article class="exp-card">
+              <header>
+                <h3>Research Associate — University of Campania “Luigi Vanvitelli”</h3>
+                <span class="year">Jan 2026 – Dec 2026</span>
+              </header>
+              <p>Reference architecture for integrated public storage systems under Privacy-by-Design; data-lifecycle models, distributed-ledger integrity, GDPR assessment, and privacy/performance trade-offs.</p>
+            </article>
+            <article class="exp-card">
+              <header>
+                <h3>Research Fellow — University of Campania “Luigi Vanvitelli”</h3>
+                <span class="year">Nov 2024 – Oct 2025</span>
+              </header>
+              <p>PRIN PNRR 2022 PaB-PIF: Privacy and Blockchain in Integrated Public Storage Systems. Designed a Privacy-by-Design architecture and analysed DLT performance, cost, and GDPR compliance.</p>
+            </article>
+            <article class="exp-card">
+              <header>
+                <h3>External Reviewer — National Science Centre (NCN), Poland</h3>
+                <span class="year">2026</span>
+              </header>
+              <p>Independent evaluation of competitive research grant proposals, including work on LLMs, multimodal AI, and autonomous agents.</p>
+            </article>
+            <article class="exp-card">
+              <header>
+                <h3>PhD Researcher — University of Naples Federico II</h3>
+                <span class="year">Oct 2021 – Jan 2026</span>
+              </header>
+              <p>PhD in Transportation Engineering. Data science, machine learning, and stated-preference survey design for Mobility-as-a-Service and travel-choice modelling.</p>
+            </article>
+          </div>
+          <div class="earlier">
+            <p class="kicker">Earlier research stays &amp; internships</p>
+            <ul>
+              <li>Data Science Intern, CIRA with IRCCS Neuromed (Dec 2020 – Sep 2021): EEG processing and seizure-detection models.</li>
+              <li>Research Internship in Physics, CIRCE Laboratory (Dec 2018 – Apr 2019): radioactive-ion implantation and proton-beam dosimetry.</li>
+              <li>Visiting Student at CERN, Geneva; INRIM, Turin (atomic clocks); University of Pavia and University of Milano-Bicocca (biomedical physics and hadrontherapy).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="publications">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Open science</p>
+              <h2>Publications &amp; Open Science</h2>
+            </div>
+            <p>
+              <a class="scholar-link" href="https://scholar.google.com/citations?user=VqeUxRYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">View full profile on Google Scholar ↗</a>
+            </p>
+          </div>
+
+          <div class="pub-list" id="flagship-pubs"></div>
+
+          <div class="cta-row" style="margin: 16px 0 8px">
+            <button class="btn btn-secondary" id="toggle-pubs" type="button" aria-expanded="false">
+              Show all 13+ publications &amp; open datasets
+            </button>
+          </div>
+
+          <div id="full-pubs" hidden>
+            <div class="toolbar">
+              <input class="search" id="pub-search" type="search" placeholder="Search publications and datasets" aria-label="Search publications and datasets" />
+              <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+              <button class="filter-btn" type="button" data-filter="journal">Journals</button>
+              <button class="filter-btn" type="button" data-filter="conference">Conferences</button>
+              <button class="filter-btn" type="button" data-filter="dataset">Open Datasets</button>
+            </div>
+            <div class="pub-list" id="all-pubs"></div>
+            <p class="pub-empty" id="pub-empty" hidden>No matching publications or datasets.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Background</p>
+              <h2>Education, Skills &amp; Scientific Service</h2>
+            </div>
+          </div>
+          <div class="two-col">
+            <article class="card compact-card">
+              <h3>Education</h3>
+              <p><strong>PhD in Transportation Engineering</strong>, University of Naples Federico II, 2026.</p>
+              <p><strong>iOS Developer Programme</strong>, Apple Developer Academy, University of Naples Federico II, 2021–2022.</p>
+              <p><strong>MSc in Data Science</strong>, University of Naples Federico II, 110/110 cum laude, 2021.</p>
+              <p><strong>BSc in Physics</strong>, University of Campania “Luigi Vanvitelli”, 100/110, 2019.</p>
+            </article>
+            <article class="card compact-card">
+              <h3>Languages</h3>
+              <p>Italian (Native), English (Fluent), French (Basic).</p>
+              <h3>Teaching</h3>
+              <p>Physics instructor, Now Doctors (2025). Subject Expert and thesis co-supervisor, University of Campania “Luigi Vanvitelli”. Teaching Assistant, Fundamentals of Programming (2022).</p>
+            </article>
+          </div>
+
+          <h3 style="margin: 28px 0 12px">Certifications</h3>
+          <div class="cert-grid">
+            <article class="skill-card compact-card">
+              <p class="kicker">Anthropic</p>
+              <h3>AI Fluency</h3>
+            </article>
+            <article class="skill-card compact-card">
+              <p class="kicker">Anthropic</p>
+              <h3>Building Effective Human-Agent Teams</h3>
+            </article>
+            <article class="skill-card compact-card">
+              <p class="kicker">Coursera</p>
+              <h3>DeepLearning.AI Specialization</h3>
+            </article>
+            <article class="skill-card compact-card">
+              <p class="kicker">Also</p>
+              <h3>Python, PCAP, CLAD, ECDL</h3>
+              <p class="compact-note">Python Programming Specialization (Coursera); PCAP — Python Essentials (Cisco Networking Academy); CLAD — Certified LabVIEW Associate Developer (NI); ECDL.</p>
+            </article>
+          </div>
+
+          <h3 style="margin: 28px 0 12px">Scientific service</h3>
+          <div class="two-col">
+            <article class="card compact-card">
+              <h3>External Grant Reviewer</h3>
+              <p>National Science Centre — NCN, Poland. Independent evaluation of competitive research proposals.</p>
+            </article>
+            <article class="card compact-card">
+              <h3>Peer reviewer</h3>
+              <p>PLOS ONE, MDPI (Applied Sciences, Analytics), IEEE PICom 2026, IEEE eScience 2026, and additional journals including Research in Transportation Business &amp; Management.</p>
+            </article>
+          </div>
+
+          <h3 style="margin: 28px 0 12px">Technical skills</h3>
+          <div class="skill-grid">
+            <article class="skill-card compact-card">
+              <h3>Computing</h3>
+              <p>Python, Swift, R, SQL, C++, MATLAB; Git, GitHub, Linux/Unix, LaTeX, LabVIEW.</p>
+            </article>
+            <article class="skill-card compact-card">
+              <h3>Data science &amp; AI</h3>
+              <p>Machine learning, deep learning, TensorFlow, Keras, scikit-learn, time-series analysis, anomaly detection, visualisation.</p>
+            </article>
+            <article class="skill-card compact-card">
+              <h3>Sensing &amp; monitoring</h3>
+              <p>Sensor-data processing, vibration analysis, feature extraction, Operational Modal Analysis, Structural Health Monitoring.</p>
+            </article>
+            <article class="skill-card compact-card">
+              <h3>Privacy &amp; systems</h3>
+              <p>Privacy-by-Design, GDPR assessment, data governance, distributed ledgers, Streamlit dashboards, SwiftUI prototyping.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap">
+          <p class="kicker">About</p>
+          <h2>Research philosophy</h2>
+          <p class="about-copy">
+            I treat measurement, models, and decisions as one system. Sensor streams, mobility surveys, and clinical time series become useful only when data quality, physical constraints, and the operator’s question stay visible. I care about portability: whether a method that works on one asset, patient, or city still holds when conditions change. Privacy-aware AI belongs in that same discipline — local, inspectable, and accountable to the people who act on the output.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap">
+          <div class="card contact-panel">
+            <p class="kicker">Contact</p>
+            <h2>Let’s talk about applied R&amp;D</h2>
+            <p class="lede">Italy · Open to Applied R&amp;D, Data Science &amp; AI roles.</p>
+            <div class="contact-actions">
+              <button class="copy-email" id="copy-email" type="button" data-email="riccio.christian.21@gmail.com">
+                riccio.christian.21@gmail.com
+                <span>Copy</span>
+              </button>
+              <a class="btn btn-secondary" href="/Christian_Riccio_CV.pdf" download>Download CV (PDF)</a>
+            </div>
+            <div class="icon-bar">
+              <a class="icon-link" href="https://www.linkedin.com/in/christian-riccio-830864169" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.64 4.75 6.07V21h-4v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.37-2.03 2.79V21H9z"/></svg>LinkedIn ↗</a>
+              <a class="icon-link" href="https://github.com/christianriccio" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub ↗</a>
+              <a class="icon-link" href="https://orcid.org/0000-0002-5867-4281" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="7.2" r="1.2" fill="currentColor"/><path d="M10.4 10h3.2v7.2h-3.2z" fill="currentColor"/></svg>ORCID ↗</a>
+              <a class="icon-link" href="https://scholar.google.com/citations?user=VqeUxRYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 13.2L5.5 12.7 4 13.5 12 18l8-4.5-1.5-.8L12 16.2z"/></svg>Google Scholar ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>Christian Riccio, PhD · Italy</span>
+        <span>christianriccio.github.io</span>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

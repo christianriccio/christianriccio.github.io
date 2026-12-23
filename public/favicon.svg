@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Christian Riccio">
+  <rect width="64" height="64" rx="12" fill="#0F2942"/>
+  <path d="M18 42V22h8.2c6.4 0 10.4 3.6 10.4 10s-4 10-10.4 10H18zm7.8-5.2c3.4 0 5.4-1.8 5.4-4.8s-2-4.8-5.4-4.8H23.4v9.6h2.4z" fill="#F8F9FA"/>
+  <circle cx="46" cy="42" r="4.2" fill="#0D9488"/>
+</svg>
